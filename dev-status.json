@@ -1,0 +1,113 @@
+{
+ "v": 1,
+ "updated": "2026-12-19T13:25:16+01:00",
+ "state": "running",
+ "milestone": {
+  "id": "M18",
+  "title": "Registry",
+  "spec": "https://github.com/granger-cloud/granger/blob/main/docs/milestones/M18-registry.md"
+ },
+ "current": {
+  "id": "H",
+  "title": "Hotfix before WP0: T48's findings",
+  "since": "2026-12-19T11:05:00Z",
+  "phase": "review"
+ },
+ "halt": null,
+ "done": 0,
+ "total": 13,
+ "wps": [
+  {
+   "id": "H",
+   "title": "Hotfix before WP0: T48's findings",
+   "status": "running"
+  },
+  {
+   "id": "H2",
+   "title": "Hotfix: Garage's metadata does not leave",
+   "status": "open"
+  },
+  {
+   "id": "0",
+   "title": "M17's leftovers",
+   "status": "open"
+  },
+  {
+   "id": "1",
+   "title": "Step 0: the conformance suite and the test",
+   "status": "open"
+  },
+  {
+   "id": "2",
+   "title": "The registry's core",
+   "status": "open"
+  },
+  {
+   "id": "3",
+   "title": "Authentication, tenancy, quota",
+   "status": "open"
+  },
+  {
+   "id": "4",
+   "title": "Garbage collection and the image commands",
+   "status": "open"
+  },
+  {
+   "id": "5",
+   "title": "Pull-through rules",
+   "status": "open"
+  },
+  {
+   "id": "6",
+   "title": "The nodes pull only from the registry",
+   "status": "open"
+  },
+  {
+   "id": "7",
+   "title": "The system images",
+   "status": "open"
+  },
+  {
+   "id": "8",
+   "title": "Alarms, rights, quotas, the consoles' pass",
+   "status": "open"
+  },
+  {
+   "id": "9a",
+   "title": "The review notes collected \"for WP9\"",
+   "status": "open"
+  },
+  {
+   "id": "9b",
+   "title": "Demo, docs, footprint, S9, the rack, release",
+   "status": "open"
+  }
+ ],
+ "road": [
+  {
+   "id": "M18",
+   "title": "registry",
+   "version": "v0.22.0"
+  },
+  {
+   "id": "M19",
+   "title": "updates",
+   "version": "v0.23.0"
+  },
+  {
+   "id": "M20",
+   "title": "consolidation and cryptography",
+   "version": "v0.24.0"
+  },
+  {
+   "id": "M21",
+   "title": "Terraform",
+   "version": null
+  },
+  {
+   "id": "M21.5",
+   "title": "1.0 readiness",
+   "version": "v1.0.0"
+  }
+ ]
+}
