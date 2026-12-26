@@ -1,0 +1,233 @@
+{
+ "v": 1,
+ "updated": "2026-12-26T15:57:19+01:00",
+ "state": "running",
+ "milestone": {
+  "id": "M19",
+  "title": "Updates and licensing",
+  "spec": "https://github.com/granger-cloud/granger/blob/main/docs/milestones/M19-updates-and-licensing.md"
+ },
+ "current": {
+  "id": "1",
+  "title": "The license verifier",
+  "since": "2026-12-26T15:00:00Z",
+  "phase": "review"
+ },
+ "halt": null,
+ "done": 16,
+ "total": 34,
+ "wps": [
+  {
+   "id": "0",
+   "title": "M18.5's leftovers and the dependencies round",
+   "status": "done"
+  },
+  {
+   "id": "1",
+   "title": "The license verifier",
+   "status": "running"
+  },
+  {
+   "id": "2",
+   "title": "Signed releases as one file, the verifier",
+   "status": "open"
+  },
+  {
+   "id": "H3",
+   "title": "A mirror can lose acknowledged writes",
+   "status": "done"
+  },
+  {
+   "id": "S3",
+   "title": "The object gateway takes x-amz-mp-object-size",
+   "status": "done"
+  },
+  {
+   "id": "H6",
+   "title": "Identity and tenant separation",
+   "status": "done"
+  },
+  {
+   "id": "H11",
+   "title": "Bounds on tenants' fields and a node's desired",
+   "status": "done"
+  },
+  {
+   "id": "H7",
+   "title": "Hotfix moved from M18.5 by D405",
+   "status": "done"
+  },
+  {
+   "id": "H8",
+   "title": "Hotfix moved from M18.5 by D405",
+   "status": "done"
+  },
+  {
+   "id": "H15",
+   "title": "The first copy hears that the second copy's",
+   "status": "open"
+  },
+  {
+   "id": "H16",
+   "title": "Room on a device is not promised twice",
+   "status": "open"
+  },
+  {
+   "id": "H14",
+   "title": "Hotfix moved from M18.5 by D405",
+   "status": "done"
+  },
+  {
+   "id": "WP6c",
+   "title": "Large clusters grouped by a label",
+   "status": "open"
+  },
+  {
+   "id": "3",
+   "title": "The license in the cluster",
+   "status": "done"
+  },
+  {
+   "id": "4",
+   "title": "A node's functions by their prerequisites",
+   "status": "done"
+  },
+  {
+   "id": "5",
+   "title": "The freeze",
+   "status": "done"
+  },
+  {
+   "id": "6",
+   "title": "Releases side by side",
+   "status": "done"
+  },
+  {
+   "id": "7",
+   "title": "The cluster version",
+   "status": "done"
+  },
+  {
+   "id": "8a",
+   "title": "The release side: reproducible builds",
+   "status": "done"
+  },
+  {
+   "id": "8b",
+   "title": "A release imported into the cluster: upload",
+   "status": "done"
+  },
+  {
+   "id": "8c",
+   "title": "release fetch, third-party images",
+   "status": "open"
+  },
+  {
+   "id": "9a",
+   "title": "Plan and controllers",
+   "status": "open"
+  },
+  {
+   "id": "9b",
+   "title": "Agents and the way back",
+   "status": "open"
+  },
+  {
+   "id": "10",
+   "title": "Garage step by step",
+   "status": "open"
+  },
+  {
+   "id": "11",
+   "title": "Packages, reboots, cgroup namespaces",
+   "status": "open"
+  },
+  {
+   "id": "12",
+   "title": "The scale-back",
+   "status": "open"
+  },
+  {
+   "id": "13",
+   "title": "The operator console: Upgrade and License",
+   "status": "open"
+  },
+  {
+   "id": "16a",
+   "title": "Review findings 5 and 6: storage",
+   "status": "open"
+  },
+  {
+   "id": "17a",
+   "title": "Data is deleted only on a stored order: volumes",
+   "status": "open"
+  },
+  {
+   "id": "17b",
+   "title": "The same: object storage, registry, backups",
+   "status": "open"
+  },
+  {
+   "id": "23",
+   "title": "The logs' export starts from what the page shows",
+   "status": "done"
+  },
+  {
+   "id": "25",
+   "title": "A lost controller may be replaced without",
+   "status": "open"
+  },
+  {
+   "id": "15a",
+   "title": "Review notes before the release",
+   "status": "open"
+  },
+  {
+   "id": "15b",
+   "title": "Demo, docs, S9, the rack, v0.24.0",
+   "status": "open"
+  }
+ ],
+ "road": [
+  {
+   "id": "M18.5",
+   "title": "controllers and the operator console",
+   "version": "v0.23.0"
+  },
+  {
+   "id": "M19",
+   "title": "updates and licensing",
+   "version": "v0.24.0"
+  },
+  {
+   "id": "M20",
+   "title": "client VPN",
+   "version": "v0.25.0"
+  },
+  {
+   "id": "M20.5",
+   "title": "the tenant console",
+   "version": "v0.26.0"
+  },
+  {
+   "id": "M21",
+   "title": "consolidation and cryptography",
+   "version": "v0.27.0"
+  },
+  {
+   "id": "M22",
+   "title": "Terraform",
+   "version": "v0.28.0"
+  },
+  {
+   "id": "M22.5",
+   "title": "1.0 readiness",
+   "version": "v1.0.0"
+  },
+  {
+   "id": "M23",
+   "title": "and later after 1.0.",
+   "version": null
+  }
+ ]
+}
