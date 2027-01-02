@@ -1,0 +1,158 @@
+{
+ "v": 1,
+ "updated": "2027-01-02T13:59:19+01:00",
+ "state": "running",
+ "milestone": {
+  "id": "M22",
+  "title": "Data and storage",
+  "spec": "https://github.com/granger-cloud/granger/blob/main/docs/milestones/M22-data-and-storage.md"
+ },
+ "current": {
+  "id": "8",
+  "title": "A bound on the number of volumes and snapshots",
+  "since": "2027-01-02T11:30:00Z",
+  "phase": "work"
+ },
+ "halt": null,
+ "done": 15,
+ "total": 18,
+ "wps": [
+  {
+   "id": "1",
+   "title": "Shared contracts for the fakes",
+   "status": "done"
+  },
+  {
+   "id": "2",
+   "title": "A lost storage node of three",
+   "status": "done"
+  },
+  {
+   "id": "6",
+   "title": "A damaged snapshot copy",
+   "status": "done"
+  },
+  {
+   "id": "9",
+   "title": "Unknown data taken back",
+   "status": "done"
+  },
+  {
+   "id": "3",
+   "title": "A two-copy volume without a hang",
+   "status": "done"
+  },
+  {
+   "id": "10",
+   "title": "Short test limits",
+   "status": "done"
+  },
+  {
+   "id": "12",
+   "title": "Releases and the public proof",
+   "status": "done"
+  },
+  {
+   "id": "13",
+   "title": "A node switched off cleanly does not hang",
+   "status": "done"
+  },
+  {
+   "id": "14",
+   "title": "What the owner found trying v0.25.0",
+   "status": "done"
+  },
+  {
+   "id": "15",
+   "title": "No sessions on the client VPN",
+   "status": "done"
+  },
+  {
+   "id": "16",
+   "title": "A group mapping taken away acts at once",
+   "status": "done"
+  },
+  {
+   "id": "17",
+   "title": "The list of connections to the outside stays",
+   "status": "done"
+  },
+  {
+   "id": "4",
+   "title": "The gap between a new copy's resync and its",
+   "status": "done"
+  },
+  {
+   "id": "5",
+   "title": "Review findings on recovery",
+   "status": "done"
+  },
+  {
+   "id": "7",
+   "title": "Storage findings left from WP16a",
+   "status": "done"
+  },
+  {
+   "id": "8",
+   "title": "A bound on the number of volumes and snapshots",
+   "status": "running"
+  },
+  {
+   "id": "11",
+   "title": "Review notes on storage and recovery",
+   "status": "open"
+  },
+  {
+   "id": "T4",
+   "title": "Time limits that tests measure get their bound",
+   "status": "open"
+  }
+ ],
+ "road": [
+  {
+   "id": "M22",
+   "title": "Data and storage",
+   "version": null
+  },
+  {
+   "id": "M23",
+   "title": "VPC gateway and service",
+   "version": "v0.27.0"
+  },
+  {
+   "id": "M24",
+   "title": "Network, access and scale",
+   "version": "v0.29.0"
+  },
+  {
+   "id": "M25",
+   "title": "The tenant console",
+   "version": "v0.30.0"
+  },
+  {
+   "id": "M26",
+   "title": "Fair limits",
+   "version": "v0.31.0"
+  },
+  {
+   "id": "M27",
+   "title": "Cryptography",
+   "version": "v0.32.0"
+  },
+  {
+   "id": "M28",
+   "title": "The API and the CLI before v1",
+   "version": "v0.33.0"
+  },
+  {
+   "id": "M29",
+   "title": "Terraform",
+   "version": "v0.34.0"
+  },
+  {
+   "id": "M30",
+   "title": "Version 1.0",
+   "version": "v1.0.0"
+  }
+ ]
+}
